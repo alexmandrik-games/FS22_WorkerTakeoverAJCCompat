@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="80">
+	<author>Alex Mandrik</author>
+	<version>1.0.0.0</version>
+
+	<title>
+		<en>Worker Takeover AJC Compat</en>
+		<hu>Worker Takeover AJC Kompatibilitás</hu>
+		<de>Worker Takeover AJC Kompatibilität</de>
+	</title>
+
+	<description>
+		<en><![CDATA[
+Compatibility bridge between Worker Takeover and Tool Height Control Additional Features (attacherJointControl).
+
+When you dismiss an AI worker while sitting in the vehicle, the header/cutter keeps its working height instead of being forced to the upper position by attacher joint height control.
+
+Requires: FS22_WorkerTakeover, FS22_attacherJointControl
+]]>
+		</en>
+		<hu><![CDATA[
+Kompatibilitási bridge a Worker Takeover és a Tool Height Control Additional Features (attacherJointControl) között.
+
+Ha a járműben ülve veszed át a munkástól az irányítást, a vágóasztal a munkamagasságon marad, ahelyett hogy az attacher joint height control a felső pozícióba emelné.
+
+Szükséges: FS22_WorkerTakeover, FS22_attacherJointControl
+]]>
+		</hu>
+		<de><![CDATA[
+Kompatibilitäts-Bridge zwischen Worker Takeover und Werkzeughöhensteuerung Zusatzfunktionen (attacherJointControl).
+
+Wenn du im Fahrzeug den KI-Arbeiter übernimmst, bleibt das Schneidwerk auf Arbeitshöhe, statt durch die Attacher-Joint-Höhensteuerung in die obere Position gehoben zu werden.
+
+Benötigt: FS22_WorkerTakeover, FS22_attacherJointControl
+]]>
+		</de>
+	</description>
+
+	<iconFilename>icon_WorkerTakeoverAJCCompat.dds</iconFilename>
+	<multiplayer supported="true"/>
+
+	<dependencies>
+		<dependency>FS22_WorkerTakeover</dependency>
+		<dependency>FS22_attacherJointControl</dependency>
+	</dependencies>
+
+	<extraSourceFiles>
+		<sourceFile filename="WorkerTakeoverAJCCompat.lua"/>
+	</extraSourceFiles>
+</modDesc>
